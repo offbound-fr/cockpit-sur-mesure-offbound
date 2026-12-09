@@ -1,0 +1,7 @@
+# Sur l'ordinateur du client seulement
+progression.md
+mon-cockpit/
+.DS_Store
+*.env
+.env*
+.dev.vars*
