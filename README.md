@@ -13,7 +13,7 @@ On prépare d'abord, on construit ensuite. Claude commence par comprendre ton ac
 - Un plan de données : pour chaque chiffre, d'où il vient et comment il est récupéré.
 - Tes outils branchés et testés, avec tes clés rangées dans un coffre sur ton ordinateur (jamais dans le chat, jamais dans le dépôt).
 - Un tableau de bord qui se met à jour tout seul (toutes les 30 minutes par défaut), avec l'heure de dernière mise à jour affichée.
-- Un accès protégé : sur ton téléphone avec Tailscale si c'est juste pour toi, ou avec un compte par personne si c'est pour ton équipe. Jamais de tableau de bord en ligne sans connexion.
+- Un accès protégé sur Cloudflare : ton adresse e-mail si c'est juste pour toi, une adresse par personne si c'est pour ton équipe. Jamais de tableau de bord en ligne sans connexion.
 - Des automatisations à ton choix, comme un récap chaque matin (qui n'a pas payé, qui est en retard, « je relance ? oui / non »). Rien ne part sans ton oui.
 - Un audit mensuel qui cherche les sources qui ne remontent plus, les angles morts et les contradictions.
 
@@ -22,7 +22,7 @@ On prépare d'abord, on construit ensuite. Claude commence par comprendre ton ac
 - Claude Desktop sur Mac ou Windows, avec l'onglet Code.
 - La liste de tes outils (même ceux que tu trouves minables).
 - Une à deux soirées.
-- Selon ton choix d'accès : un petit serveur loué (quelques euros par mois, voir `docs/hebergement.md`) pour toi seul, ou un compte Vercel et un compte Supabase pour ton équipe.
+- Un compte Cloudflare (Claude te guide pour le créer).
 
 ## Les 3 gestes
 
@@ -45,7 +45,7 @@ On prépare d'abord, on construit ensuite. Claude commence par comprendre ton ac
 - `modeles/plan-de-donnees.md` : le modèle du plan de données.
 - `modeles/catalogue-sources.md` : pour dix-sept outils courants, comment récupérer la donnée, avec le lien de la documentation officielle (relevé le 09/12/2026, avec ce qui n'a pas pu être vérifié). Le pas-à-pas Meta Developers y figure.
 - `modeles/prompt-audit-mensuel.md` : le prompt de l'audit.
-- `docs/hebergement.md` : VPS et Tailscale, Vercel avec comptes, Supabase, Cloudflare, et les règles de sécurité.
+- `docs/hebergement.md` : tout sur Cloudflare (D1, Workers, Cron Triggers, Cloudflare Access) et les règles de sécurité.
 - `scripts/` : la fenêtre masquée qui range tes clés (Mac et Windows).
 
 ## Ce qui reste chez toi

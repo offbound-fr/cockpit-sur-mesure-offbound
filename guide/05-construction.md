@@ -12,7 +12,8 @@ Maintenant seulement, on construit. Tout est prêt : tes sources répondent (pha
    - **Factures et impayés** : ce qui est dû, ce qui est en retard, depuis combien de temps.
    - **Modules selon l'activité** : pub Meta ou Google (une vue par client : on clique sur un client et on voit son propre tableau de bord), contenu LinkedIn et Instagram, SEO, abonnés et ventes, rendez-vous. Ne propose que les modules dont les sources sont branchées et testées.
    - **État des sources** : pour chaque source, sa dernière synchronisation, et un signal clair quand elle ne remonte plus.
-3. **Fais choisir et personnaliser** : écrans à garder, à enlever, à ajouter. Demande son envie de style : l'ancien tableau de bord qu'il aimait, ses couleurs, la charte du Cockpit Offbound, un mélange. Note-le dans `mon-cockpit/activite.md`.
+3. **Fais choisir et personnaliser** : écrans à garder, à enlever, à ajouter. Demande son envie de style : l'ancien tableau de bord qu'il aimait, ses couleurs, un mélange. Note-le dans `mon-cockpit/activite.md`.
+   - **Le design par défaut** : le composant « Corbel Sales Dashboard » de 21st.dev (https://21st.dev/@codeandchill/components/corbel-sales-dashboard). Ses cartes de chiffres, ses graphiques et son système de design (espacements, typographie, couleurs) servent de base visuelle. Montre-le au client, récupère son code depuis la page du composant (commande d'installation ou bouton de copie affichés sur la page), puis adapte-le à ses couleurs et à ses écrans. Les données affichées restent les siennes, jamais celles de l'exemple.
 4. **Récupère la base.** Demande l'accord, puis :
    - Mac : `git clone https://github.com/offbound-fr/cockpit-offbound mon-cockpit/app`
    - Windows : `git clone https://github.com/offbound-fr/cockpit-offbound mon-cockpit\app`
@@ -30,12 +31,12 @@ Maintenant seulement, on construit. Tout est prêt : tes sources répondent (pha
    - **Lisible sur téléphone** : une colonne, boutons faciles à toucher. Le client l'ouvrira dessus.
    - **Les écrans que le client écarte ne chargent rien** (pas de requête, pas de clé).
    - **Aucune clé dans le code**, aucune valeur réelle dans un fichier d'exemple.
-   - Reprends du Cockpit Offbound ce qui sert (mise en page, fiche entreprise, pipeline, tableau de bord à cartes). Pour les sources de factures, tu peux réutiliser ses connecteurs (Pennylane, Qonto, saisie à la main) comme scripts de synchronisation si le client utilise ces outils.
+   - Reprends du Cockpit Offbound ce qui sert (déploiement sur Cloudflare avec D1 et mot de passe, fiche entreprise, pipeline), et le style du composant Corbel Sales Dashboard pour les cartes et les graphiques. Pour les sources de factures, tu peux réutiliser ses connecteurs (Pennylane, Qonto, saisie à la main) comme scripts de synchronisation si le client utilise ces outils.
 7. **Construis écran par écran**, en montrant chaque écran au client avant de passer au suivant, avec ses vraies données. Applique ses retours un par un.
 8. **Vérifie en continu.** Lance les contrôles de la base (`npm run check`, `npm run lint`, `npm run build`) et corrige ce qui échoue sans désactiver une règle.
 9. **Trace chaque chiffre.** Écris `mon-cockpit/chiffres-et-sources.md` : un tableau « écran, chiffre affiché, ligne du plan, source ». Relis-le avec le client.
 10. **Teste le cas qui doit échouer.** Coupe volontairement une source (clé retirée dans l'environnement de test, jamais dans le coffre) : le tableau de bord doit dire clairement que cette source ne remonte plus, sans afficher de faux chiffre ni planter.
-11. **Ouvre-le sur son téléphone**, par le chemin d'accès choisi en phase 4 (Tailscale ou page protégée par connexion).
+11. **Ouvre-le sur son téléphone**, par le chemin d'accès choisi en phase 4 (Cloudflare Access, puis le mot de passe du Cockpit).
 
 ## Preuve à montrer
 

@@ -2,6 +2,11 @@
 
 Chaque version dit ce qui change. Quand le client met à jour son Cockpit Sur Mesure, Claude lit ce fichier et dit ce qui est nouveau.
 
+## 1.1 (10/12/2026)
+
+- Hébergement : tout sur Cloudflare (données dans D1, application sur Workers, mise à jour par Cron Triggers, accès par Cloudflare Access). Plus de VPS, de Tailscale, de Vercel ni de Supabase.
+- Design par défaut : le composant Corbel Sales Dashboard de 21st.dev pour les cartes et les graphiques.
+
 ## v1.0 (2026-12-09)
 
 Première version.
